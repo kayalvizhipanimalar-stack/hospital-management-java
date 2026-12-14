@@ -1,6 +1,4 @@
-# hospital-management-java
 # Hospital Management System (Java)
-
 A simple Java Swing GUI to add, search and delete patient records.
 
 ## Features
